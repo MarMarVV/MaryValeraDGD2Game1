@@ -1,0 +1,58 @@
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class IntroScript : MonoBehaviour
+{//Using Code from Game0  
+
+    public int Index = 0;
+    public string[] IntroArray;
+    public string[] SecondaryArray;
+    public string[] ThirdArray;
+
+    public string[] Famished;
+    public string[] Starving;
+    void Start()
+    {
+        IntroArray[0] = "You feel a cool breeze climb up your back.";
+        IntroArray[1] = "Since you fell down here you've gotten an eerie feeling.";
+        IntroArray[2] = "No doubt due to the local folktale spun by the locals.";
+        IntroArray[3] = "Despite knowing it's all hogwash, you can't shake the feeling.";
+
+        SecondaryArray[0] = "...You take a couple of steps...";
+        SecondaryArray[1] = "What is that smell?";
+        SecondaryArray[2] = "...";
+        SecondaryArray[3] = "Its salty, warm, as if emminating from moist cavern.";
+        SecondaryArray[4] = "It's hungry.";
+
+        ThirdArray[0] = "This hallway is so long..";
+        ThirdArray[1] = "it doesn't seem to end...";
+        ThirdArray[2] = "...";
+        ThirdArray[3] = "You're hungry";
+
+        Famished[0] = "...";
+        Famished[1] = "You're Famished";
+
+        Starving[0] = "...";
+        Starving[1] = "You're STARVING";
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if(Mouse.current.leftButton.wasPressedThisFrame){
+             NextText();
+           // CharArrayFunction();
+        }
+        
+    }
+    void NextText(){  
+       // if(Index < Lines.IntroText.Length){
+       // text.text = Lines.IntroText[Index];
+      //  Debug.Log(Lines.IntroText[Index]);
+     //   } else {
+       // Textbox.SetActive(false);
+        //inUse = 1;
+      //  }
+      //  Index += 1;  
+    }
+}
