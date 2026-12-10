@@ -34,6 +34,8 @@ public class IntroScript : MonoBehaviour
 
         Starving[0] = "...";
         Starving[1] = "You're STARVING";
+
+        //
     }
 
     // Update is called once per frame
