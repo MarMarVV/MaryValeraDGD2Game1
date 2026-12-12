@@ -51,6 +51,9 @@ public class IntroScript : MonoBehaviour
         
     }
     void NextText(){  
+        if(IntroArray.Length > 3){
+            //then go to next array.
+        }
       //IntroArray[Index];
       }
 
