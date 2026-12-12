@@ -11,6 +11,8 @@ public class IntroScript : MonoBehaviour
 
     public string[] Famished;
     public string[] Starving;
+
+   // public TMP_Text Text;
     void Start()
     {
         IntroArray[0] = "You feel a cool breeze climb up your back.";
@@ -42,19 +44,14 @@ public class IntroScript : MonoBehaviour
     void Update()
     {
         if(Mouse.current.leftButton.wasPressedThisFrame){
+             Index += 1;
              NextText();
            // CharArrayFunction();
         }
         
     }
     void NextText(){  
-       // if(Index < Lines.IntroText.Length){
-       // text.text = Lines.IntroText[Index];
-      //  Debug.Log(Lines.IntroText[Index]);
-     //   } else {
-       // Textbox.SetActive(false);
-        //inUse = 1;
-      //  }
-      //  Index += 1;  
-    }
+      //IntroArray[Index];
+      }
+
 }
