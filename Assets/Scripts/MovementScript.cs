@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 public class MovementScript : MonoBehaviour
 {
     public float Speed = 0.15f;
+    public float DoubleDash = 0f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,20 +16,24 @@ public class MovementScript : MonoBehaviour
        transform.rotation = Quaternion.Euler(0f, 0f, 0f);
         //Goal to swap between object behavior. When shift click the travel margin increases to 0.25
         if(Keyboard.current.wKey.isPressed){
-            transform.position = new Vector3(transform.position.x,transform.position.y,transform.position.z - Speed);
+            transform.position = new Vector3(transform.position.x,transform.position.y + DoubleDash,transform.position.z - Speed);
         }
         if(Keyboard.current.sKey.isPressed){
-            transform.position = new Vector3(transform.position.x,transform.position.y,transform.position.z + Speed);
+            transform.position = new Vector3(transform.position.x,transform.position.y + DoubleDash ,transform.position.z + Speed);
         }
         if(Keyboard.current.aKey.isPressed){
-            transform.position = new Vector3(transform.position.x + Speed,transform.position.y,transform.position.z);
+            transform.position = new Vector3(transform.position.x + Speed,transform.position.y + DoubleDash,transform.position.z);
         }
         if(Keyboard.current.dKey.isPressed){
-            transform.position = new Vector3(transform.position.x - Speed,transform.position.y,transform.position.z);
+            transform.position = new Vector3(transform.position.x - Speed,transform.position.y + DoubleDash,transform.position.z);
         }
         //Restrict to key press 2-3 times.
         if(Keyboard.current.spaceKey.isPressed){
             transform.position = new Vector3(transform.position.x,transform.position.y + Speed,transform.position.z);
+        }
+
+        if(transform.position.y > 2){
+            DoubleDash = 0.15f;
         }
     }
     void OnCollisionEnter(Collision collision){
