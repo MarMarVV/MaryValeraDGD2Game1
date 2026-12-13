@@ -31,4 +31,10 @@ public class MovementScript : MonoBehaviour
             transform.position = new Vector3(transform.position.x,transform.position.y + Speed,transform.position.z);
         }
     }
+    void OnCollisionEnter(Collision collision){
+        if(collision.gameObject.CompareTag("Barrier")){
+            Debug.Log("barrier");
+            //LinearVelocity = 0
+        }
+    }
 }

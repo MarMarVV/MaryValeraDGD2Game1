@@ -7,6 +7,7 @@ TagManager:
   - POV1
   - POV2
   - Barrier
+  - Room1
   layers:
   - Default
   - TransparentFX
