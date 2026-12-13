@@ -1,6 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
-
+using TMPro;
 public class IntroScript : MonoBehaviour
 {//Using Code from Game0  
 
@@ -11,6 +11,9 @@ public class IntroScript : MonoBehaviour
 
     public string[] Famished;
     public string[] Starving;
+
+    public GameObject Textbox;
+    public TMP_Text TextboxText;
 
    // public TMP_Text Text;
     void Start()
@@ -43,6 +46,8 @@ public class IntroScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        TextboxText.text = IntroArray[Index];
+        Debug.Log(TextboxText.text);
         if(Mouse.current.leftButton.wasPressedThisFrame){
              Index += 1;
              NextText();
@@ -51,9 +56,10 @@ public class IntroScript : MonoBehaviour
         
     }
     void NextText(){  
-        if(IntroArray.Length > 3){
+       // if(IntroArray[Index] > 4){
+           // Textbox.SetActive(false);
             //then go to next array.
-        }
+       // }
       //IntroArray[Index];
       }
 
