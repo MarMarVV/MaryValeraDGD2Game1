@@ -14,6 +14,7 @@ public class CameraScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position = Player.transform.position + new Vector3(5f,3f ,10.5f);
+        SecondCam.transform.position = Player.transform.position + new Vector3(5f,5.75f ,10.5f);
+        MainCam.transform.position = Player.transform.position + new Vector3(0f,3f ,0f);
     }
 }

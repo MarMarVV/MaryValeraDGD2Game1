@@ -1037,7 +1037,7 @@ Camera:
     width: 1
     height: 1
   near clip plane: 0.3
-  far clip plane: 64.62
+  far clip plane: 191.5
   field of view: 17
   orthographic: 0
   orthographic size: 5
