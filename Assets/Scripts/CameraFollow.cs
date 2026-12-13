@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class CameraScript : MonoBehaviour
 {
+    public GameObject MainCam;
+    public GameObject SecondCam;
     public GameObject Player;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
