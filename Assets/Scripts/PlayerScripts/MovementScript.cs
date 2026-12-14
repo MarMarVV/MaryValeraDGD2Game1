@@ -27,20 +27,20 @@ public class MovementScript : MonoBehaviour
         transform.rotation = Quaternion.Euler(0f, 0f, 0f);
         //Goal to swap between object behavior. When shift click the travel margin increases to 0.25
         if(Keyboard.current.wKey.isPressed){
-            transform.position = new Vector3(transform.position.x,transform.position.y + DoubleDash,transform.position.z - Speed);
+            RB.linearVelocity = new Vector3(RB.linearVelocity.x,RB.linearVelocity.y + DoubleDash,RB.linearVelocity.z - Speed);
         }
         if(Keyboard.current.sKey.isPressed){
-            transform.position = new Vector3(transform.position.x,transform.position.y + DoubleDash ,transform.position.z + Speed);
+            RB.linearVelocity = new Vector3(RB.linearVelocity.x,RB.linearVelocity.y + DoubleDash,RB.linearVelocity.z + Speed);
         }
         if(Keyboard.current.aKey.isPressed){
-            transform.position = new Vector3(transform.position.x + Speed,transform.position.y + DoubleDash,transform.position.z);
+            RB.linearVelocity = new Vector3(RB.linearVelocity.x + Speed,RB.linearVelocity.y + DoubleDash,RB.linearVelocity.z);
         }
         if(Keyboard.current.dKey.isPressed){
-            transform.position = new Vector3(transform.position.x - Speed,transform.position.y + DoubleDash,transform.position.z);
+            RB.linearVelocity = new Vector3(RB.linearVelocity.x - Speed,RB.linearVelocity.y + DoubleDash,RB.linearVelocity.z);
         }
         //Restrict to key press 2-3 times.
         if(Keyboard.current.spaceKey.isPressed){
-            transform.position = new Vector3(transform.position.x,transform.position.y + Speed,transform.position.z);
+            RB.linearVelocity = new Vector3(RB.linearVelocity.x,RB.linearVelocity.y + Speed,RB.linearVelocity.z);
         }
 
         if(transform.position.y > 2){
