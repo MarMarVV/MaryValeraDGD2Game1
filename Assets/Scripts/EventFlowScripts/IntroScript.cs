@@ -17,6 +17,12 @@ public class IntroScript : MonoBehaviour
 
     public bool inUse = true;
 
+    public bool HitFood1 = false;
+
+    public bool HitFood2 = false;
+
+    public bool HitFood3 = false;
+
    // public TMP_Text Text;
     void Start()
     {
@@ -57,11 +63,33 @@ public class IntroScript : MonoBehaviour
         }
         
     }
-    void NextText(){  
+    void NextText(){ 
         if(Index > IntroArray.Length - 1){
             inUse = false;
           Textbox.SetActive(false);
             //then go to next array.
+        }
+
+        if(HitFood1 == true){
+            if(Index > SecondaryArray.Length - 1){
+                inUse = false;
+                Textbox.SetActive(false);
+                 //then go to next array.
+            }
+        }
+        if(HitFood2 == true){
+            if(Index > ThirdArray.Length - 1){
+                inUse = false;
+                Textbox.SetActive(false);
+                 //then go to next array.
+            }     
+        }
+        if(HitFood3 == true){
+            if(Index >  Starving.Length - 1){
+                inUse = false;
+                Textbox.SetActive(false);
+                 //then go to next array.
+            }
         }
       //IntroArray[Index];
       }
