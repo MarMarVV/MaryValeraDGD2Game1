@@ -2363,6 +2363,7 @@ GameObject:
   - component: {fileID: 801836436}
   - component: {fileID: 801836435}
   - component: {fileID: 801836434}
+  - component: {fileID: 801836438}
   m_Layer: 0
   m_Name: BlackVisible
   m_TagString: Barrier
@@ -2463,6 +2464,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!114 &801836438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 801836433}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ea3a0332a311bf4a9566d82da5acdb0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YouWinScript
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
