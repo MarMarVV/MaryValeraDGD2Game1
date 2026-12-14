@@ -1378,7 +1378,7 @@ MonoBehaviour:
   YellowWalls: {fileID: 2020598153}
   RedWalls: {fileID: 1332167889}
   BlueWalls: {fileID: 997235450}
-  Textbox: {fileID: 0}
+  Textbox: {fileID: 1082783906}
   GameManager: {fileID: 552259357}
   IntroScript: {fileID: 1082783908}
 --- !u!54 &348796280
