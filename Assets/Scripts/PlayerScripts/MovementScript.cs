@@ -56,6 +56,7 @@ public class MovementScript : MonoBehaviour
         }
 
         if(collision.gameObject.CompareTag("Pancake")){
+            RB.linearVelocity = new Vector3(0f, 0f, 0f);
             //Play text
             IntroScript.HitFood1 = true;
             Textbox.SetActive(true);
@@ -64,6 +65,7 @@ public class MovementScript : MonoBehaviour
         }
 
         if(collision.gameObject.CompareTag("Steak")){
+            RB.linearVelocity = new Vector3(0f, 0f, 0f);
             //Play text
             IntroScript.HitFood2 = true;
             Textbox.SetActive(true);
@@ -72,6 +74,7 @@ public class MovementScript : MonoBehaviour
         }
 
         if(collision.gameObject.CompareTag("Meatballs")){
+            RB.linearVelocity = new Vector3(0f, 0f, 0f);
             //Play text
             IntroScript.HitFood3 = true;
             Textbox.SetActive(true);
