@@ -18,6 +18,8 @@ public class GameManager : MonoBehaviour
     {
         if(TextboxUI.inUse == true){
             TextboxInUse = true;
+        } else {
+            TextboxInUse = false;
         }
     }
 }
