@@ -61,12 +61,15 @@ public class IntroScript : MonoBehaviour
             TextboxText.text = IntroArray[Index];
         }
         if(HitFood1 == true){
+            inUse = true;
             TextboxText.text = SecondaryArray[Index];
         }
         if(HitFood2 == true){
+            inUse = true;
             TextboxText.text = ThirdArray[Index];
         }
        if(HitFood3 == true){
+            inUse = true;
             TextboxText.text = Starving[Index];
         }
         Debug.Log(TextboxText.text);
