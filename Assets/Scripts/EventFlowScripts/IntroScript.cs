@@ -17,6 +17,8 @@ public class IntroScript : MonoBehaviour
 
     public bool inUse = true;
 
+    public bool OnStart = true;
+
     public bool HitFood1 = false;
 
     public bool HitFood2 = false;
@@ -48,13 +50,25 @@ public class IntroScript : MonoBehaviour
         Starving[0] = "...";
         Starving[1] = "You're STARVING";
 
+        TextboxText.text = IntroArray[Index];
         //
     }
 
     // Update is called once per frame
     void Update()
     {
-        TextboxText.text = IntroArray[Index];
+        if(OnStart == true){
+            TextboxText.text = IntroArray[Index];
+        }
+        if(HitFood1 == true){
+            TextboxText.text = SecondaryArray[Index];
+        }
+        if(HitFood2 == true){
+            TextboxText.text = ThirdArray[Index];
+        }
+       if(HitFood3 == true){
+            TextboxText.text = Starving[Index];
+        }
         Debug.Log(TextboxText.text);
         if(Mouse.current.leftButton.wasPressedThisFrame){
              Index += 1;
@@ -64,15 +78,21 @@ public class IntroScript : MonoBehaviour
         
     }
     void NextText(){ 
-        if(Index > IntroArray.Length - 1){
-            inUse = false;
-          Textbox.SetActive(false);
-            //then go to next array.
+        if(OnStart == true){
+            if(Index > IntroArray.Length - 1){
+                inUse = false;
+                OnStart = false;
+                Index = 0;
+                Textbox.SetActive(false);
+                //then go to next array.
+            }
         }
 
         if(HitFood1 == true){
             if(Index > SecondaryArray.Length - 1){
                 inUse = false;
+                HitFood1 = false;
+                Index = 0;
                 Textbox.SetActive(false);
                  //then go to next array.
             }
@@ -80,6 +100,8 @@ public class IntroScript : MonoBehaviour
         if(HitFood2 == true){
             if(Index > ThirdArray.Length - 1){
                 inUse = false;
+                HitFood2 = false;
+                Index = 0;
                 Textbox.SetActive(false);
                  //then go to next array.
             }     
@@ -87,6 +109,8 @@ public class IntroScript : MonoBehaviour
         if(HitFood3 == true){
             if(Index >  Starving.Length - 1){
                 inUse = false;
+                HitFood3 = false;
+                Index = 0;
                 Textbox.SetActive(false);
                  //then go to next array.
             }

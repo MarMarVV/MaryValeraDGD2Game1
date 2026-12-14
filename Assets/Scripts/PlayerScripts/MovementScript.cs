@@ -10,8 +10,10 @@ public class MovementScript : MonoBehaviour
     public GameObject YellowWalls;
     public GameObject RedWalls;
     public GameObject BlueWalls;
+    public GameObject Textbox;
 
     public GameManager GameManager;
+    public IntroScript IntroScript;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -55,18 +57,24 @@ public class MovementScript : MonoBehaviour
 
         if(collision.gameObject.CompareTag("Pancake")){
             //Play text
+            IntroScript.HitFood1 = true;
+            Textbox.SetActive(true);
             //Walls go down
             YellowWalls.SetActive(false);
         }
 
         if(collision.gameObject.CompareTag("Steak")){
             //Play text
+            IntroScript.HitFood2 = true;
+            Textbox.SetActive(true);
             //Walls go down
             BlueWalls.SetActive(false);
         }
 
         if(collision.gameObject.CompareTag("Meatballs")){
             //Play text
+            IntroScript.HitFood3 = true;
+            Textbox.SetActive(true);
             //Walls go down
             RedWalls.SetActive(false);
         }
