@@ -6,6 +6,10 @@ public class MovementScript : MonoBehaviour
     public float DoubleDash = 0f;
 
     public Rigidbody RB;
+    
+    public GameObject YellowWalls;
+    public GameObject RedWalls;
+    public GameObject BlueWalls;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -46,14 +50,20 @@ public class MovementScript : MonoBehaviour
 
         if(collision.gameObject.CompareTag("Pancake")){
             //Play text
+            //Walls go down
+            YellowWalls.SetActive(false);
         }
 
         if(collision.gameObject.CompareTag("Steak")){
             //Play text
+            //Walls go down
+            BlueWalls.SetActive(false);
         }
 
         if(collision.gameObject.CompareTag("Meatballs")){
             //Play text
+            //Walls go down
+            RedWalls.SetActive(false);
         }
     }
 }
