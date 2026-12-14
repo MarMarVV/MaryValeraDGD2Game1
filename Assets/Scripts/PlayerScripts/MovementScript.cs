@@ -4,10 +4,12 @@ public class MovementScript : MonoBehaviour
 {
     public float Speed = 0.15f;
     public float DoubleDash = 0f;
+
+    public Rigidbody RB;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        RB = GetComponent<Rigidbody>();
     }
 
     // Update is called once per frame
@@ -39,7 +41,7 @@ public class MovementScript : MonoBehaviour
     void OnCollisionEnter(Collision collision){
         if(collision.gameObject.CompareTag("Barrier")){
             Debug.Log("barrier");
-            //LinearVelocity = 0
+            RB.linearVelocity = new Vector3(0f, 0f, 0f);
         }
 
         if(collision.gameObject.CompareTag("Pancake")){

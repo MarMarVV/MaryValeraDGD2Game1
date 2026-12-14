@@ -626,7 +626,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 2212009239438826721, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &218824140
@@ -1417,6 +1417,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementScript
   Speed: 0.15
   DoubleDash: 0
+  RB: {fileID: 0}
 --- !u!54 &348796280
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -2237,7 +2238,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2228417370725966487, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &671352273
@@ -2400,7 +2401,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -8678823145569952518, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &759592165
@@ -2849,7 +2850,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -1550514412580984892, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &997235450
@@ -3168,10 +3169,23 @@ MonoBehaviour:
   - 
   - 
   - 
-  SecondaryArray: []
-  ThirdArray: []
-  Famished: []
-  Starving: []
+  SecondaryArray:
+  - 
+  - 
+  - 
+  - 
+  - 
+  ThirdArray:
+  - 
+  - 
+  - 
+  - 
+  Famished:
+  - 
+  - 
+  Starving:
+  - 
+  - 
   Textbox: {fileID: 1082783906}
   TextboxText: {fileID: 66475965}
 --- !u!1 &1112099405
@@ -3219,7 +3233,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.49999997
-  m_Speed: 3.5
+  m_Speed: 50
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
@@ -3763,33 +3777,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!54 &1264167194
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8707273951639449699}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 0
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
 --- !u!64 &1264167199
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -3809,7 +3796,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 4493585093827132993, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &1332167889
@@ -3972,7 +3959,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.49999997
-  m_Speed: 3.5
+  m_Speed: 50
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
@@ -4156,7 +4143,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 8385836491182413749, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &1388699606
@@ -4575,7 +4562,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: 8552134717624371188, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!54 &1525685399
@@ -4624,7 +4611,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -3329902420748629119, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &1569428726
@@ -5080,7 +5067,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -153830957423991239, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!54 &1901638827
@@ -5129,7 +5116,7 @@ MeshCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 5
-  m_Convex: 0
+  m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -5053925668127403250, guid: 384ef496e6d14a342b010466b2bfc8e0, type: 3}
 --- !u!1 &1905412273
@@ -5364,7 +5351,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.49999997
-  m_Speed: 3.5
+  m_Speed: 50
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120
@@ -6765,11 +6752,10 @@ GameObject:
   - component: {fileID: 4083501150114163166}
   - component: {fileID: 3260616447785815027}
   - component: {fileID: 7762067043471479394}
-  - component: {fileID: 1264167194}
   - component: {fileID: 1264167199}
   m_Layer: 0
   m_Name: Cube.001
-  m_TagString: Untagged
+  m_TagString: Barrier
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
