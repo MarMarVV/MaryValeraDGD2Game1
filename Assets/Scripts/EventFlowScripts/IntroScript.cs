@@ -15,6 +15,8 @@ public class IntroScript : MonoBehaviour
     public GameObject Textbox;
     public TMP_Text TextboxText;
 
+    public bool inUse = true;
+
    // public TMP_Text Text;
     void Start()
     {
@@ -56,6 +58,9 @@ public class IntroScript : MonoBehaviour
         
     }
     void NextText(){  
+        if(Index > IntroArray.Length - 2){
+           inUse = false;
+        }
         if(Index > IntroArray.Length - 1){
           Textbox.SetActive(false);
             //then go to next array.

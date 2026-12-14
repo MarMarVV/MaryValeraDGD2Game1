@@ -10,6 +10,8 @@ public class MovementScript : MonoBehaviour
     public GameObject YellowWalls;
     public GameObject RedWalls;
     public GameObject BlueWalls;
+
+    public GameManager GameManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,7 +21,8 @@ public class MovementScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-       transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+     if(GameManager.TextboxInUse != true){
+        transform.rotation = Quaternion.Euler(0f, 0f, 0f);
         //Goal to swap between object behavior. When shift click the travel margin increases to 0.25
         if(Keyboard.current.wKey.isPressed){
             transform.position = new Vector3(transform.position.x,transform.position.y + DoubleDash,transform.position.z - Speed);
@@ -41,6 +44,8 @@ public class MovementScript : MonoBehaviour
         if(transform.position.y > 2){
             DoubleDash = 0.15f;
         }
+     }
+
     }
     void OnCollisionEnter(Collision collision){
         if(collision.gameObject.CompareTag("Barrier")){

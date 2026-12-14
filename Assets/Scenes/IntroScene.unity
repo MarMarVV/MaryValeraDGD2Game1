@@ -1378,6 +1378,7 @@ MonoBehaviour:
   YellowWalls: {fileID: 2020598153}
   RedWalls: {fileID: 1332167889}
   BlueWalls: {fileID: 997235450}
+  GameManager: {fileID: 552259357}
 --- !u!54 &348796280
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -1748,7 +1749,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 48ed8341c7c4f1049a902694fcf276d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  PlayerMov: {fileID: 0}
+  PlayerMov: {fileID: 348796279}
+  TextboxUI: {fileID: 1082783908}
+  TextboxInUse: 0
 --- !u!1 &591260596
 GameObject:
   m_ObjectHideFlags: 0
@@ -3067,6 +3070,7 @@ MonoBehaviour:
   - 
   Textbox: {fileID: 1082783906}
   TextboxText: {fileID: 66475965}
+  inUse: 1
 --- !u!1 &1112099405
 GameObject:
   m_ObjectHideFlags: 0
