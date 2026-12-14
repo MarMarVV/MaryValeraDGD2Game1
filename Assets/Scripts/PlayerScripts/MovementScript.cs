@@ -41,5 +41,17 @@ public class MovementScript : MonoBehaviour
             Debug.Log("barrier");
             //LinearVelocity = 0
         }
+
+        if(collision.gameObject.CompareTag("Pancakes")){
+            //Play text
+        }
+
+        if(collision.gameObject.CompareTag("Steak")){
+            //Play text
+        }
+
+        if(collision.gameObject.CompareTag("Meatballs")){
+            //Play text
+        }
     }
 }

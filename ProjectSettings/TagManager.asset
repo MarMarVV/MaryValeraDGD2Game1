@@ -8,6 +8,9 @@ TagManager:
   - POV2
   - Barrier
   - Room1
+  - Pancake
+  - Steak
+  - Meatballs
   layers:
   - Default
   - TransparentFX
