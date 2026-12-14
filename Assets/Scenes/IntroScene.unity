@@ -1389,7 +1389,7 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 348796273}
   serializedVersion: 5
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
@@ -3078,6 +3078,7 @@ MonoBehaviour:
   HitFood1: 0
   HitFood2: 0
   HitFood3: 0
+  FinalEnemy: {fileID: 2082857614}
 --- !u!1 &1112099405
 GameObject:
   m_ObjectHideFlags: 0
@@ -5264,7 +5265,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &2082857615
 Transform:
   m_ObjectHideFlags: 0
@@ -5304,7 +5305,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.49999997
-  m_Speed: 50
+  m_Speed: 100
   m_Acceleration: 8
   avoidancePriority: 50
   m_AngularSpeed: 120

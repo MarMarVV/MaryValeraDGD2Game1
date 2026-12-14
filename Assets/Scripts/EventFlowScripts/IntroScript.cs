@@ -25,6 +25,8 @@ public class IntroScript : MonoBehaviour
 
     public bool HitFood3 = false;
 
+    public GameObject FinalEnemy;
+
    // public TMP_Text Text;
     void Start()
     {
@@ -115,6 +117,7 @@ public class IntroScript : MonoBehaviour
                 HitFood3 = false;
                 Index = 0;
                 Textbox.SetActive(false);
+                FinalEnemy.SetActive(true);
                  //then go to next array.
             }
         }
