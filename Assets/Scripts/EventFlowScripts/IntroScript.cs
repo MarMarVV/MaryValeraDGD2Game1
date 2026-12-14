@@ -56,10 +56,10 @@ public class IntroScript : MonoBehaviour
         
     }
     void NextText(){  
-       // if(IntroArray[Index] > 4){
-           // Textbox.SetActive(false);
+        if(Index > IntroArray.Length - 1){
+          Textbox.SetActive(false);
             //then go to next array.
-       // }
+        }
       //IntroArray[Index];
       }
 

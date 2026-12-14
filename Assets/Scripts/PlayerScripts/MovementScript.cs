@@ -42,7 +42,7 @@ public class MovementScript : MonoBehaviour
             //LinearVelocity = 0
         }
 
-        if(collision.gameObject.CompareTag("Pancakes")){
+        if(collision.gameObject.CompareTag("Pancake")){
             //Play text
         }
 
